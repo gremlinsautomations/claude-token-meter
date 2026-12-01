@@ -1,0 +1,13 @@
+{
+  "name": "claude-token-meter",
+  "description": "Usage bars for Claude Code: the 5-hour and weekly limits, above the prompt.",
+  "owner": {
+    "name": "gremlinsautomations"
+  },
+  "plugins": [
+    {
+      "name": "token-meter",
+      "source": "./"
+    }
+  ]
+}

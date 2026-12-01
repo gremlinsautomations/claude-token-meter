@@ -1,0 +1,9 @@
+{
+  "name": "token-meter",
+  "version": "0.1.0",
+  "description": "Two bars above the prompt showing the account's 5-hour and weekly usage limits, with the reset time on hover.",
+  "author": { "name": "gremlinsautomations" },
+  "repository": "https://github.com/gremlinsautomations/claude-token-meter",
+  "license": "MIT",
+  "types": "./types/index.d.ts"
+}
